@@ -5,6 +5,7 @@ A stylized low-poly racing project created in **Blender**.
 ## Preview
 
 ![Low-Poly Racing Preview](<images/capture/Low-Poly-Racing-Unity & Blender.png>)
+![Low-Poly Racing Preview](<images/capture/Low-Poly-Racing.png>)
 
 ## About This Project
 
